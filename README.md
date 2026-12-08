@@ -1,7 +1,7 @@
 # Hi there, I'm Fkm_X3 👋
 
 ## 💻 Featured Projects
-### [Wolframite](https://github.com/fkm-X3/Wolframite)
+### [Wolframite](https://github.com/Iron-Based/Wolframite)
 A low level imperative functional language built completely from scratch in zig 0.17.1 (i hate zig)
 
 ## 🔥 GitHub streak
